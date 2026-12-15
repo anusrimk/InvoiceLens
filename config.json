@@ -1,0 +1,1 @@
+{"seed":42,"max_images":300,"canny_low":50,"canny_high":150,"test_size":0.25,"min_df":2,"max_df":0.95,"ngram_range":[1,2],"ocr_timeout":12}
